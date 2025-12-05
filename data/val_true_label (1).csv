@@ -1,0 +1,101 @@
+date,headline,vader_compound,vader_label,finbert_label,finbert_score,true_label
+2019-07-16,"Domino's CEO says investors are subsidizing third-party delivery, and it's hurting Domino's growth",-0.0258,neutral,negative,0.9717426300048830,negative
+2020-03-09,Traders talk low-beta plays and S&P key levels as stocks plunge,0.25,positive,neutral,0.4735976457595830,neutral
+2020-03-12,Cramer's lightning round: Trade Desk is a 'high-growth stock that will bounce back',0.0,neutral,positive,0.8017650842666630,positive
+2019-05-08,"Cramer Remix: There aren't enough safety zones in this market, so don't buy into the weakness",-0.6288,negative,neutral,0.9166960716247560,negative
+2019-05-01,"AMD CEO: With new products launching, 2019 is a 'growth year'",0.3818,positive,positive,0.9225358963012700,positive
+2018-03-22,Cramer Remix: Why you should buy high-growth stocks during the sell-off,0.0,neutral,neutral,0.8913875818252560,neutral
+2020-04-23,"European, US markets could fall 15% 'below the lows we've already seen': Strategist",-0.2023,negative,negative,0.9679177403450010,negative
+2018-06-08,Oath CEO Tim Armstrong: Verizon's CEO shift is a 'pure signal' that it'll lead in 5G,0.0,neutral,positive,0.7001312375068670,positive
+2019-08-12,"The economy is not falling into a recession, but the slowdown stocks are working, Cramer says",0.2235,positive,positive,0.5093924403190610,neutral
+2020-01-10,Cramer's week ahead: 'This is a good moment for profit-taking',0.4404,positive,positive,0.803372323513031,positive
+2018-04-16,Cramer unpacks the bank stocks' weakness after strong earnings reports,0.128,positive,negative,0.8823201060295110,negative
+2019-01-08,Cramer's lightning round: I prefer cannabis stock Canopy Growth over Tilray,0.3818,positive,neutral,0.8586268424987790,neutral
+2020-01-28,Jim Cramer: Expect Tesla's stock to fall hard on an earnings miss,-0.25,negative,negative,0.941843569278717,negative
+2019-08-01,Cell tower CEO explains how the 5G rush 'lengthens and strengthens' our growth rate,0.6808,positive,positive,0.9214851260185240,positive
+2018-12-06,CEO of world's largest restaurant company talks chasing growth with e-commerce technology,0.3818,positive,neutral,0.6798343062400820,neutral
+2018-04-02,"As 2Q begins, strong profits seen overcoming concerns about big tech",0.7351,positive,positive,0.9380133152008060,positive
+2019-08-21,Cramer Remix: Lowe's rally was fueled by more than just a strong quarter,0.552,positive,positive,0.9383252263069150,positive
+2018-05-11,Cramer's game plan: Strong consumer spending could drive upside surprises,0.6369,positive,positive,0.7884199023246770,positive
+2019-10-03,Constellation CEO says stock fell on earnings after Canopy losses 'mixed up' investors,-0.4019,negative,negative,0.9706528186798100,negative
+2018-04-03,Trump's tax cut windfall lifts stock dividends to new record,-0.2732,negative,positive,0.9069488048553470,positive
+2019-01-04,Cramer's lightning round: 'Do some trimming' in Qualcomm if the stock rallies,0.0,neutral,neutral,0.8737433552742000,neutral
+2019-07-25,"Invisalign maker falls short in China, but CEO says he's optimistic about summer sales",0.4497,positive,positive,0.8084841966629030,positive
+2019-09-13,"Everlane needed to open stores because 'basically' no online-only companies are profitable, CEO says",0.1779,positive,neutral,0.8993629217147830,neutral
+2019-12-16,Cramer's lightning round: Boeing may fall below $300 a share,0.296,positive,negative,0.9605002999305730,negative
+2018-12-11,Cramer: Pick individual stocks with long-term growth stories in this 'treacherous' market,0.3818,positive,neutral,0.9336633086204530,positive
+2018-02-19,Top stock exchange CEO urges caution over profit on controversial volatility products,0.4404,positive,negative,0.7826249599456790,negative
+2019-09-18,"Small, midsize businesses are 'much stronger' than large enterprise right now, Tech Data CEO says",0.3818,positive,positive,0.919501543045044,positive
+2019-10-22,"Hasbro in Q4 has 'come out of the gates' strongly, CEO Brian Goldner tells Jim Cramer",0.2732,positive,positive,0.9461244344711300,positive
+2018-04-02,"Market plunges on first day of second-quarter trading, but some analysts remain bullish",0.0,neutral,negative,0.9576349258422850,negative
+2020-03-09,Cramer's lightning round: Canopy Growth is 'too dicey' in a 'dicey environment',0.3818,positive,negative,0.7468810677528380,negative
+2020-04-22,"S&P 500 faces more weakness as pressure builds, chart analyst warns",-0.7146,negative,negative,0.9549642205238340,negative
+2020-03-23,Stocks have 'at least 10% to 15%' further to fall: Scaramucci,0.0,neutral,negative,0.9423133134841920,negative
+2018-07-11,Cramer's new call on Stitch Fix: Seize on pullbacks in this soaring stock,0.0,neutral,neutral,0.7706748247146610,neutral
+2019-07-02,One signal shows the S&P 500 and Apple can surge double digits: Cramer,0.0,neutral,neutral,0.7397206425666810,positive
+2018-07-19,"Microsoft's 17 percent revenue growth is not sustainable, says CFRA Research's Kessler",0.3818,positive,negative,0.7760094404220580,negative
+2018-12-03,Cramer explains how to profit from China's trade concessions,0.4404,positive,neutral,0.8139312863349920,neutral
+2020-02-10,"Everything Jim Cramer said on 'Mad Money,' including market rotation, Uber's road to profitability",-0.2732,negative,neutral,0.9323777556419370,neutral
+2018-05-09,"Cramer defends Disney and Walmart's 'bold' investments after stocks fall on ESPN, Flipkart news",0.0,neutral,negative,0.9352403283119200,negative
+2019-08-22,Cramer Remix: I'd be a buyer of VMware on weakness,-0.4215,negative,neutral,0.9073397517204290,neutral
+2019-10-01,Jim Cramer says this is 'a good time to start looking for stocks to buy into weakness',0.0258,neutral,positive,0.6810023188591000,positive
+2020-01-09,Jim Cramer says 'hold your nose and buy' Bed Bath & Beyond on 19% plunge,0.0,neutral,neutral,0.9343793392181400,neutral
+2018-05-23,"Cramer credits Tiffany's staggering post-earnings rally to new CEO, strong execution",0.7003,positive,positive,0.8677077293396000,positive
+2018-03-08,"Cramer: Buy Jack Daniels maker Brown-Forman on growth prospects, global appeal",0.5859,positive,neutral,0.7797026634216310,neutral
+2018-07-11,"Not even strong earnings can prevent a 10 percent plunge, top Invesco market watcher warns",-0.2964,negative,negative,0.7902411222457890,negative
+2018-09-04,Cramer: Put the cloud kings on your shopping list for the September slump,0.0,neutral,neutral,0.9159564971923830,neutral
+2018-09-21,"Red Hat CEO: 'We expect this is the bottom' in enterprise growth, it should re-accelerate",0.3818,positive,positive,0.7449614405632020,positive
+2019-03-27,"S&P is having its best quarter since 2009, and history points to another surge",0.6369,positive,positive,0.8984806537628170,positive
+2019-02-26,Cramer: Home Depot got hit by bad weather and produced a windfall for investors,-0.5423,negative,negative,0.9681400060653690,negative
+2018-11-30,Cramer Remix: This company's earnings could signal a weakening economy,-0.3182,negative,negative,0.9638935923576360,negative
+2018-07-05,"Consumer spending may dangerously weaken and hurt stocks, analyst Nick Colas warns",-0.8625,negative,negative,0.9691145420074460,negative
+2018-09-14,Cramer: Wingstop's 'world domination' plan makes this restaurant stock a buy on weakness,-0.4588,negative,neutral,0.7570688724517820,neutral
+2019-04-29,3M CEO on disappointing earnings: We're getting ahead of the curve in China and weak sectors,-0.7269,negative,negative,0.9542346596717830,negative
+2020-01-13,Cramer's lightning round: IBM's downgrade makes no sense,-0.296,negative,negative,0.6539228558540340,negative
+2019-04-08,"Cramer: Investors should take analyst downgrades of GE, Boeing seriously",-0.1779,negative,negative,0.6704412698745730,negative
+2018-01-03,Cramer dubs Children's Place a 'fabulous' buy on weakness,-0.4215,negative,positive,0.6970599293708800,positive
+2019-07-11,Why tech stocks could continue to see huge growth,0.5994,positive,neutral,0.82747483253479,neutral
+2018-07-23,"No longer 'trapped at a non-food company,' Frank's RedHot drives growth for McCormick, CEO says",-0.4588,negative,neutral,0.6934158802032470,neutral
+2018-11-28,"Salesforce has never been stronger or in a better position than it is now, CEO says after earnings",0.1818,positive,positive,0.944123387336731,positive
+2018-10-23,"Cramer's lightning round: If you want to invest in non-opioid painkillers, buy Canopy Growth",0.4404,positive,neutral,0.8740859627723690,neutral
+2020-05-29,It's a good time to take profits from the US stock market: Analyst,0.7003,positive,neutral,0.7829281091690060,neutral
+2020-04-28,"Wall Street's 'incredibly strong month' is based on 'hope,' Jim Cramer warns",0.4927,positive,neutral,0.7775813341140750,neutral
+2018-05-05,Here's why Kentucky Derby owner Churchill Downs sees digital as a massive growth engine,0.3818,positive,neutral,0.8614664673805240,neutral
+2020-02-10,"'Uber's clearly gotten its act together' in order to become profitable, Jim Cramer says",0.6808,positive,positive,0.8327954411506650,positive
+2019-05-23,Cramer Remix: Why Chipotle's downgrade is misguided,0.0,neutral,neutral,0.762218713760376,neutral
+2019-07-29,Canadian gold mine CEO: 'Gold blossoms' in a low-interest rate economy,0.0,neutral,neutral,0.7965707182884220,neutral
+2018-06-13,"People missed 'exactly what we told them' about RH before furniture maker's 30% jump, CEO says",-0.296,negative,neutral,0.8345009684562680,neutral
+2019-08-26,"Digital wave and values-based business are driving Salesforce's growth, CEO says",0.3818,positive,neutral,0.6429396867752080,neutral
+2018-04-05,"Cramer Remix: If the jobs report is strong, it may mean it’s time to buy the homebuilders",0.5106,positive,neutral,0.646301805973053,neutral
+2019-12-30,Cramer unpacks 'mechanical' market crashes that have nothing to do with the economy,0.0,neutral,neutral,0.7935767769813540,neutral
+2019-01-08,"Novartis CEO talks chasing cures over profitable treatments, says they will 'ultimately' be valued",0.7003,positive,positive,0.6838289499282840,positive
+2020-03-26,"Micron's surprise quarter means a windfall could be in store for AMD and Nvidia, Jim Cramer says",0.2732,positive,negative,0.9080535769462590,negative
+2018-03-05,Use bitcoin to hedge fears of losses during a trade war: Bitcoin bull Brian Kelly,-0.8555,negative,neutral,0.9077060222625730,neutral
+2019-06-13,Cramer's lightning round: Ball is in a duopoly. It's a 'total windfall',0.0,neutral,negative,0.5962521433830260,negative
+2019-12-03,Salesforce co-CEO Keith Block downplays profit forecastguidance cut: 'Business looks strong',0.296,positive,positive,0.8603489398956300,positive
+2018-01-23,Cramer's lightning round: Buy HP Inc. despite Morgan Stanley's downgrade,0.0,neutral,neutral,0.6256294846534730,neutral
+2018-05-07,"Cramer's lightning round: If you own stock in a gold company, you can take profits here",0.4404,positive,neutral,0.9307595491409300,neutral
+2019-04-03,Cramer Remix: Don't sweat it—athleisure is still strong,0.5106,positive,neutral,0.7189385294914250,neutral
+2018-01-19,"WWE is a 'data powerhouse' thanks to content, growth and digital, CFO says",0.6705,positive,neutral,0.5025242567062380,neutral
+2018-05-29,Stock market plunge is a buying opportunity: Analysts,0.4215,positive,neutral,0.8385170698165890,neutral
+2019-01-17,Leuthold's Jim Paulsen: Economy could see sub-2% growth this year — but that could help stocks,0.6542,positive,positive,0.946876049041748,positive
+2019-09-23,Canopy Growth CEO: 'We're ready to launch vape products into Canada',0.6249,positive,positive,0.8814762830734250,positive
+2019-01-29,Cramer Remix: Don't jump the gun—Nvidia's stock isn't done falling,0.1139,positive,neutral,0.8909351825714110,neutral
+2019-11-25,Cramer's lightning round: Take profits and sell some shares of Sonos,0.6249,positive,neutral,0.9026857614517210,neutral
+2018-02-22,If the S&P jumps up the run could continue,0.0,neutral,neutral,0.6030240654945370,neutral
+2019-08-14,Cramer's lightning round: Expect a 'little more weakness' in this group,-0.4243,negative,negative,0.780147910118103,negative
+2019-09-23,"Everything Jim Cramer said on 'Mad Money,' including stock valuations, Canopy Growth vapes",-0.1531,negative,neutral,0.9357295632362370,neutral
+2017-12-22,Cramer: I helped investors through the 2010 flash crash by following one key rule,-0.4019,negative,neutral,0.8188965320587160,neutral
+2020-03-10,"If the S&P 500 breaks this level, it could fall to 2018 lows, trader says",-0.2023,negative,negative,0.9674314856529240,negative
+2019-11-04,Jim Cramer: The same obstacles that scared investors drove the market to record highs,-0.6705,negative,neutral,0.3745116889476780,neutral
+2018-12-11,Cramer's lightning round: You may end up regretting selling 'pure growth' stocks here,-0.0258,neutral,neutral,0.6738777160644530,neutral
+2019-04-23,Cramer: Investors betting against Hasbro and Twitter bolstered markets to record highs,0.0,neutral,positive,0.9414666295051580,positive
+2018-11-06,Cramer: Charts suggest Apple's stock could bottom this week and then soar to new highs,0.0,neutral,negative,0.9633811712265020,negative
+2018-07-18,Cramer Remix: Don’t despair about the transports’ weakness,-0.6249,negative,neutral,0.8620138764381410,neutral
+2019-07-01,Cramer Remix: I'd downgrade 100 stocks before ditching Lululemon,0.0,neutral,negative,0.8820837736129760,negative
+2018-05-08,"For the first time since 2015, we're seeing organic growth: Valeant Pharma CEO",0.3818,positive,positive,0.5324171185493470,positive
+2018-07-10,Cramer: The real cause of the bank stocks' weakness isn't the yield curve — it's trade,-0.4215,negative,negative,0.6820260286331180,negative
+2019-11-05,"Everything Jim Cramer said on 'Mad Money,' including growth and value stocks, Twilio CEO, AI trading",0.2023,positive,neutral,0.9427744150161740,neutral
+2019-11-07,"Qorvo's strong quarter 'breathed new life' into chipmakers, 5G plays, Jim Cramer says",0.6486,positive,positive,0.8021754622459410,positive
+2018-04-20,"Cramer's lightning round: Edwards Lifesciences is simplifying heart surgery, and it's a buy",0.0,neutral,positive,0.5387238264083860,positive
+2018-04-10,Investors look to exit the S&P 500 on rallies as the Trump honeymoon turns into a separation,0.0,neutral,negative,0.537578284740448,negative

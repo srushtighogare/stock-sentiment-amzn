@@ -1,0 +1,101 @@
+date,headline,vader_compound,vader_label,finbert_label,finbert_score,true_label
+2018-11-29,"We have the first-mover advantage in 5G, Qualcomm CEO says",0.25,positive,neutral,0.6607576012611390,positive
+2018-08-22,Cramer's lightning round: Buy this stock as a defensive play,0.3612,positive,neutral,0.913078248500824,positive
+2019-12-09,"Jim Cramer: Be ready to buy stocks if this Fed, tariff scenario happens",0.3612,positive,neutral,0.894003689289093,positive
+2019-01-09,Cramer's lightning round: Autozone has the 'best buyback' I've ever seen—it's a buy,0.6369,positive,positive,0.6952540278434750,positive
+2019-09-27,Jim Cramer's week ahead: We need more downside before I'm ready to get more positive,0.6249,positive,neutral,0.8017251491546630,negative
+2019-06-05,"Investors are betting a recession is coming, Jim Cramer says",-0.4215,negative,negative,0.876757025718689,negative
+2019-03-25,Cramer: Buy Nike's pullback because the company will over deliver,0.0,neutral,neutral,0.8883912563323980,positive
+2019-04-15,Most US cannabis stores are 'underperforming' their potential: Retail industry vet and cannabis CEO,0.0,neutral,negative,0.9544745683670040,negative
+2019-12-30,"S&P 500, Russell 2000 and Nasdaq are at risk of pulling back, charts suggest",-0.2732,negative,negative,0.9082677960395810,negative
+2018-12-07,Cramer's lightning round: There are better drug stocks to own than GlaxoSmithKline,0.4404,positive,positive,0.6757126450538640,neutral
+2020-02-25,Mastercard CEO says it's important to know when it's time to step aside,0.2023,positive,neutral,0.9251978397369390,neutral
+2020-04-23,"European, US markets could fall 15% 'below the lows we've already seen': Strategist",-0.2023,negative,negative,0.9679177403450010,negative
+2019-11-05,"This market is showing 'no mercy' to high-growth stocks in lieu of value names, Jim Cramer says",0.4019,positive,neutral,0.7096803784370420,negative
+2018-11-06,Jim Cramer predicts what the midterm election's outcome could mean for the stock market,0.0,neutral,neutral,0.8216124176979070,neutral
+2019-11-22,"'We've been in this slow melt higher,' technical analyst says",0.0,neutral,negative,0.852674126625061,neutral
+2018-05-04,Cramer reviews Berkshire Hathaway's top 5 stock positions,0.2023,positive,neutral,0.9379576444625850,neutral
+2018-07-24,David Rosenberg issues bubble warning in credit market: It will tear into stocks,0.0516,positive,negative,0.867171585559845,negative
+2020-05-06,Jim Cramer on Wall Street trading trends: 'This action makes little sense',0.0,neutral,negative,0.6493616104125980,neutral
+2018-03-28,Cramer's lightning round: The tariff-plagued Deere is a long-term play,0.34,positive,neutral,0.674923837184906,positive
+2018-12-04,Cramer's lightning round: Barnes & Noble's stock is trading like it could get acquired,0.3612,positive,neutral,0.8699029088020330,positive
+2019-03-08,Cramer's game plan: Friday's rebound is something to celebrate going into next week,0.5719,positive,neutral,0.8453767895698550,positive
+2019-05-09,"Cramer: How Trump's 'surreal, fanciful vision' can force China to a trade agreement",0.6369,positive,neutral,0.8490902781486510,negative
+2018-04-20,"Cramer: Legalization is bad for marijuana pricing—right now, pot stocks look expensive",-0.5423,negative,negative,0.91314297914505,neutral
+2019-02-28,"Dungeons & Dragons is having its best year ever, Hasbro CEO says",0.6369,positive,positive,0.6918985247612,positive
+2018-08-01,Cramer makes the case for valuing Apple's stock like Procter & Gamble's,0.5994,positive,neutral,0.8496307134628300,negative
+2018-04-30,Cramer's lightning round: Corning's stock is an unnecessary victim of T-Mobile-Sprint merger,-0.2732,negative,negative,0.5814739465713500,neutral
+2020-03-20,AMN Healthcare recent acquisitions come just in time to fight coronavirus outbreak,-0.3818,negative,positive,0.4966307580471040,neutral
+2018-09-18,"Cramer's lightning round: With those fundamentals, I can't recommend GameStop here",-0.2755,negative,neutral,0.8784255981445310,neutral
+2019-03-27,"Cramer Remix: Don't panic over the housing start number; Instead, use it to buy into these stocks",0.4592,positive,neutral,0.9203130006790160,neutral
+2019-01-24,"Okta now has over 100 million registered users, says CEO",0.0,neutral,neutral,0.6720870733261110,neutral
+2018-09-24,Cramer Remix: Patience is key in today's market,0.0,neutral,neutral,0.8363379240036010,positive
+2018-04-23,Cramer's lightning round: Ingersoll-Rand is the right stock for this economic phase,0.0,neutral,neutral,0.7207699418067930,neutral
+2019-04-03,Cramer: Dave & Busters has the keys to successful retail in 2019,0.5859,positive,positive,0.8258311748504640,negative
+2018-06-21,Cramer: The market is saying there's no real loser in Disney and Comcast's battle for Fox assets,-0.7579,negative,neutral,0.7869225144386290,positive
+2019-11-25,Credit Suisse sees almost 10% upside in the S&P 500 in 2020,0.3818,positive,positive,0.90822434425354,neutral
+2018-05-16,PayPal CFO: Our merchants aren't interested in crypto—it's too volatile,-0.3089,negative,neutral,0.8191013932228090,positive
+2018-03-01,Cramer: Don't be fooled—retail REITs' stocks are still very risky to own,-0.2716,negative,neutral,0.6727514863014220,positive
+2018-10-18,"Cramer on 5 consumer staples stocks he likes right now, including Constellation Brands and Costco",0.4215,positive,neutral,0.924578070640564,positive
+2019-04-03,Cramer Remix: You can't ignore the rebound in these two food companies,0.2755,positive,positive,0.5785908699035650,negative
+2020-07-14,Cramer's lightning round: Buy more VMware,0.0,neutral,neutral,0.6487305760383610,positive
+2019-10-23,"Everything Jim Cramer said on 'Mad Money,' including earnings, CSX and ServiceNow CEOs",-0.4939,negative,neutral,0.9125978946685790,positive
+2019-04-11,Ollie's Bargain Outlet CEO: We'll open 950 stores — 'Brick and mortar isn't dead',0.6419,positive,neutral,0.6086822152137760,neutral
+2019-11-08,"TJX, Ross, Burlington are beneficiaries of 'roadkill losers in the mall,' Jim Cramer says",-0.1531,negative,negative,0.8744763731956480,positive
+2018-03-22,Cramer: This decline isn't about the Fed. It's about Trump and the elites,0.0,neutral,neutral,0.6122779846191410,neutral
+2020-06-16,Cramer's lightning round: Let's buy some Pinterest,0.0,neutral,neutral,0.9187893867492680,positive
+2018-06-14,"Cramer: No matter who wins the Fox battle, Disney and Comcast are both 'substantially undervalued'",0.0,neutral,negative,0.9037606716156010,positive
+2019-05-30,Pioneer CEO says the natural gas company avoided a downturn in prices by shipping out to California,0.0258,neutral,positive,0.7266997694969180,negative
+2020-02-12,"Carnival stock's rally is a sign 'this market is driven by hope,' Jim Cramer says",0.0,neutral,positive,0.9209136366844180,negative
+2019-03-12,Cramer: Dick's Sporting Goods 'dropped the bomb' in its earnings call that has hurt other retailers,0.1531,positive,negative,0.9477894902229310,negative
+2018-07-23,Cramer's lightning round: Sell half of your position in beer stocks on concerning industry trends,0.0,neutral,neutral,0.8911649584770200,positive
+2019-07-02,Cramer Remix: A warm welcome for the latest fintech play,0.743,positive,positive,0.5644177198410030,positive
+2018-09-26,Cramer: Winterwear maker Canada Goose is 'best of the bunch' in recovering retail sector,0.6369,positive,positive,0.9072980880737310,neutral
+2018-10-29,"Cramer's lightning round: In this market, inexpensive stocks aren't necessarily buys",0.0,neutral,neutral,0.9190471172332760,negative
+2018-05-07,Cramer: Warren Buffett's aversion to iPhones might've been what kept him out of Amazon and Alphabet,-0.296,negative,neutral,0.6738965511322020,negative
+2019-01-08,Cramer Remix: Not so fast—the Fed might not be done with its rate hikes yet,0.0,neutral,neutral,0.5280568599700930,neutral
+2018-11-30,"Even at $6, Snap's stock still isn't a bargain, Cramer warns: 'It's an ill-advised decision to buy'",-0.0762,negative,negative,0.7990517020225530,neutral
+2019-09-21,11 years later: Cramer's 'They know nothing!' rant — Here's the complete transcript,-0.4003,negative,neutral,0.9154054522514340,negative
+2020-02-04,Jim Cramer: Tuesday's relief rally created an 'opportunity' for profit-taking,0.6249,positive,positive,0.9227600693702700,neutral
+2019-08-30,Cramer Remix: How brand names can help you find long-term winners,0.7003,positive,neutral,0.8940991163253780,positive
+2019-07-19,"Cramer Remix: If the Fed cuts rates, this is a must-own stock",-0.296,negative,neutral,0.6134526133537290,neutral
+2018-12-17,Cramer's lightning round: 'Yield will protect you in this awful market',-0.2263,negative,neutral,0.7092968821525570,negative
+2019-03-21,Cramer Remix: Levi's stock is too rich to buy after its high-flying IPO,0.5574,positive,negative,0.8143784403800960,positive
+2020-06-25,Marc Benioff says 35 states are now using Salesforce's contact tracing technology for coronavirus,0.0,neutral,neutral,0.8886495232582090,negative
+2020-02-21,Cramer's lightning round: 'Roku is a great way to play cord-cut',0.7579,positive,neutral,0.5291390419006350,negative
+2020-04-03,Cramer's lightning round: Delta Air Lines is not a buy,0.0,neutral,neutral,0.9114882946014400,neutral
+2020-01-27,"Bond yields are falling and that could stunt bank profits, Jim Cramer warns",0.2263,positive,negative,0.9692686200141910,neutral
+2019-04-30,Homebuilder CEO saw momentum shift in Q1: 'The consumer is definitely more engaged',0.6901,positive,positive,0.911751925945282,positive
+2019-08-14,What it would take for Trump to agree to a deal with China,0.3612,positive,neutral,0.9037039279937740,negative
+2019-03-08,Cramer Remix: This stock is looking its selfie best,0.6369,positive,neutral,0.8478659987449650,neutral
+2019-12-18,Cramer: These stocks worked during Clinton's impeachment process and can work during Trump's,0.0,neutral,neutral,0.9356808662414550,negative
+2018-11-19,"Cramer: The bear thesis holds in beer stock Molson Coors, but you can buy it for speculation",0.0,neutral,neutral,0.939631998538971,positive
+2018-04-24,Cramer Remix: Navigating buying opportunities in tech amid a sell-off,0.3818,positive,neutral,0.817589521408081,negative
+2019-06-19,Cramer's lightning round: Signet Jewelers is still in the 'penalty box',-0.4588,negative,neutral,0.6725613474845890,neutral
+2020-03-30,Abbott Labs CEO on new coronavirus test launches: 'There's a need for more',0.0,neutral,neutral,0.634814977645874,neutral
+2019-04-15,Macy's CEO responds to Jeff Bezos: We put our tax savings back into our employees,0.0,neutral,neutral,0.7301979064941410,negative
+2020-05-18,Jim Cramer advises investors not to get too optimistic over Moderna vaccine progress,0.6249,positive,neutral,0.8968833088874820,neutral
+2020-01-29,Cramer's lightning round: I am a buyer of AT&T here,0.0,neutral,neutral,0.9084736704826360,negative
+2020-07-13,Salesforce's Marc Benioff: Face masks can end the U.S. coronavirus crisis within weeks,-0.6249,negative,neutral,0.8101956844329830,negative
+2018-07-13,"This CEO is watching out for the 2,800 level of the S&P 500",0.0,neutral,neutral,0.8988701105117800,negative
+2018-01-05,Cramer's game plan: Feeding the beast with a bank earnings kicker,0.0,neutral,neutral,0.9306358098983770,positive
+2018-09-06,Cramer's top stock picks for his 'fantasy portfolio' draft,0.2023,positive,neutral,0.8451185822486880,neutral
+2018-01-16,"Cramer's charts suggest Amazon, Alphabet, Netflix and Nvidia's stocks might be about to pull back",0.1779,positive,negative,0.9560773372650150,negative
+2019-05-31,"IBM CEO: AI-driven jobs are coming, and businesses need to prepare a new generation of workers",0.0,neutral,neutral,0.5432569980621340,positive
+2019-01-31,"How Facebook, GE and Apple turned their struggles into stock gains: Cramer",-0.0258,neutral,neutral,0.911749005317688,neutral
+2020-06-04,Jim Cramer: The pandemic led to 'one of the greatest wealth transfers in history',0.8126,positive,positive,0.7660781741142270,positive
+2018-10-18,"Cramer shares the 5 energy stocks he likes right now, including Marathon and ConocoPhillips",0.7269,positive,neutral,0.9243276715278630,positive
+2019-07-29,Cramer: Get ready to buy these stocks as the market awaits a rate cut,0.1779,positive,neutral,0.8018564581871030,positive
+2018-04-12,Gap CEO Art Peck: Big data gives us major advantages over competitors,0.3612,positive,positive,0.9469165802001950,neutral
+2020-07-15,Cramer's lightning round: I like Beyond Meat,0.3612,positive,neutral,0.8924859762191770,negative
+2018-05-29,Stock market plunge is a buying opportunity: Analysts,0.4215,positive,neutral,0.8385170698165890,negative
+2018-03-28,Cramer makes the case for consumer goods stocks amid tech-led declines,0.0,neutral,negative,0.4772072732448580,positive
+2018-08-15,Cramer's lightning round: Gamble on Pinnacle Entertainment,0.4215,positive,neutral,0.9227898120880130,positive
+2018-12-07,"Cramer: Buy shares in cloud plays Salesforce, Splunk, VMware, Workday on downturns",0.4939,positive,neutral,0.9222804307937620,positive
+2019-12-27,"Cramer Remix: When companies show you who they are, believe them",0.0,neutral,neutral,0.9411048889160160,positive
+2019-05-02,"Cramer's lightning round: Cirrus is an Apple supplier, but I wouldn't buy here",0.0,neutral,neutral,0.9186818599700930,neutral
+2020-05-20,Lowe's to support reopening minority businesses with $25 million in grants,0.5574,positive,positive,0.8457470536232000,positive
+2018-10-31,"Cramer Remix: Facebook's not back yet, but it's on its way",0.0,neutral,neutral,0.8140819072723390,neutral
+2019-01-04,Cramer's lightning round: 'Do some trimming' in Qualcomm if the stock rallies,0.0,neutral,neutral,0.8737433552742000,neutral
+2018-12-18,Fed needs to take 'wait-and-see' approach to rate hikes for stocks to get 'sustained' rally,0.0,neutral,neutral,0.6036478281021120,neutral
+2019-11-25,"Sell the pot stocks — the market is 'not what it was cracked up to be,' Jim Cramer says",0.0,neutral,negative,0.5459334254264830,negative

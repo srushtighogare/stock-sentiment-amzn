@@ -1,0 +1,18 @@
+# Python venv
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# MacOS
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Streamlit cache (optional)
+.streamlit/
+
+# Local editor settings (optional)
+.vscode/
