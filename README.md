@@ -35,29 +35,17 @@ This project tests:
 “Can sentiment from financial headlines improve AMZN trading performance?”
 
 Project Structure
-
 stock-sentiment-amzn/
-
 │
-
 ├─ app.py                         # Streamlit dashboard
-
 ├─ notebook.ipynb                 # Notebook with full modeling workflow
-
 │
-
 ├─ data/
-
 │   ├─ df_sentiment_headlines.csv # Headline-level sentiment results
-
 │   ├─ daily_sentiment_amzn.csv   # Daily aggregated sentiment + AMZN price
-
 │   ├─ strategy_backtest.csv      # Strategy returns & backtest series
-
 │
-
 ├─ requirements.txt               # Dependencies for reproducibility
-
 └─ README.md
 
 Tech Stack
